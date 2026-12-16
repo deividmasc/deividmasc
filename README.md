@@ -12,7 +12,7 @@ Desenvolvedor **full stack** no Brasil. Gosto de transformar problemas do dia a 
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godotengine&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
@@ -24,7 +24,7 @@ Desenvolvedor **full stack** no Brasil. Gosto de transformar problemas do dia a 
 | [gerador-certificado](https://github.com/deividmasc/gerador-certificado) | Criação e download de certificados personalizados | Angular · Bootstrap · html2canvas |
 | [escala-louvor](https://github.com/deividmasc/escala-louvor) | PWA com a escala do ministério de louvor | HTML · JavaScript · PWA |
 
-Também desenvolvo projetos privados: um jogo multiplayer 3D em Godot, um roguelite de cartas em TypeScript e ferramentas de automação em Python.
+Também desenvolvo projetos privados: um jogo multiplayer 3D em Unity, um roguelite de cartas em TypeScript e ferramentas de automação em Python.
 
 ## 📫 Contato
 
