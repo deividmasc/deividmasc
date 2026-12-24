@@ -24,3 +24,7 @@ Desenvolvedor **full stack** com foco em Angular, NestJS e TypeScript. Crio apli
 | [gerador-certificado](https://github.com/deividmasc/gerador-certificado) | Criação e download de certificados personalizados | Angular · Bootstrap · html2canvas |
 
 Também desenvolvo projetos privados: um jogo multiplayer 3D em Unity, um roguelite de cartas em TypeScript e ferramentas de automação em Python.
+
+## 📫 Contato
+
+[LinkedIn](https://www.linkedin.com/in/deivid-mascarello-4900a2178/)
