@@ -1,6 +1,6 @@
 # Olá, eu sou o Deivid 👋
 
-Desenvolvedor **full stack** no Brasil. Gosto de transformar problemas do dia a dia em ferramentas que funcionam: apps web, automações, extensões de navegador e jogos.
+Desenvolvedor **full stack** com foco em Angular, NestJS e TypeScript. Crio aplicações web e automações, do banco de dados à interface.
 
 ## 🛠️ Stack
 
@@ -22,10 +22,5 @@ Desenvolvedor **full stack** no Brasil. Gosto de transformar problemas do dia a 
 |---|---|---|
 | [PlataformaHabitos](https://github.com/deividmasc/PlataformaHabitos) | Gestão de hábitos com check-ins, painel de progresso e insights | Angular · NestJS · Prisma · MongoDB |
 | [gerador-certificado](https://github.com/deividmasc/gerador-certificado) | Criação e download de certificados personalizados | Angular · Bootstrap · html2canvas |
-| [escala-louvor](https://github.com/deividmasc/escala-louvor) | PWA com a escala do ministério de louvor | HTML · JavaScript · PWA |
 
 Também desenvolvo projetos privados: um jogo multiplayer 3D em Unity, um roguelite de cartas em TypeScript e ferramentas de automação em Python.
-
-## 📫 Contato
-
-Fique à vontade para me chamar por aqui no GitHub.
